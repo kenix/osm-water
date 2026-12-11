@@ -3,3 +3,9 @@ work/
 out/
 .DS_Store
 __pycache__/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
